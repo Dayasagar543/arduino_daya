@@ -1,0 +1,1376 @@
+{
+  "format": "vectorcraft",
+  "version": 4,
+  "generator": "VectorCraft 0.24.1",
+  "pdfCompatible": true,
+  "pdf": {
+    "mime": "application/pdf",
+    "blob": [
+      0,
+      15323
+    ]
+  },
+  "document": {
+    "version": 3,
+    "title": "Untitled-2",
+    "units": "Points",
+    "rulers": "artboard",
+    "color_mode": "Cmyk",
+    "artboards": [
+      {
+        "id": 1,
+        "name": "Artboard 1",
+        "rect": {
+          "x0": 0.0,
+          "y0": 0.0,
+          "x1": 612.0,
+          "y1": 792.0
+        },
+        "show_center_mark": false,
+        "show_cross_hairs": false
+      }
+    ],
+    "layers": [
+      {
+        "id": 1,
+        "name": "Layer 1",
+        "kind": {
+          "type": "layer",
+          "color": {
+            "Preset": 0
+          },
+          "template": false,
+          "printable": true,
+          "children": [
+            {
+              "id": 3,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "cmyk",
+                        "c": 0.3538846,
+                        "m": 1.0,
+                        "y": 0.0,
+                        "k": 0.0
+                      }
+                    }
+                  },
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "none"
+                    },
+                    "width": 1.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            178.55172413793105,
+                            230.1871921182266
+                          ]
+                        },
+                        {
+                          "p": [
+                            114.24240537869267,
+                            193.54834793008433
+                          ]
+                        },
+                        {
+                          "p": [
+                            47.6022660654334,
+                            225.75370796579412
+                          ]
+                        },
+                        {
+                          "p": [
+                            62.57520518680863,
+                            153.26988579292654
+                          ]
+                        },
+                        {
+                          "p": [
+                            11.353152109904173,
+                            99.84335061323259
+                          ]
+                        },
+                        {
+                          "p": [
+                            84.91625615763544,
+                            91.68472906403943
+                          ]
+                        },
+                        {
+                          "p": [
+                            119.8994256958166,
+                            26.459954386136786
+                          ]
+                        },
+                        {
+                          "p": [
+                            150.39098519388426,
+                            93.90147114025567
+                          ]
+                        },
+                        {
+                          "p": [
+                            223.23382607958467,
+                            107.01687866045232
+                          ]
+                        },
+                        {
+                          "p": [
+                            168.5155421716489,
+                            156.85664981653642
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 6,
+              "kind": {
+                "type": "text",
+                "kind": {
+                  "kind": "area",
+                  "frame": {
+                    "subpaths": [
+                      {
+                        "anchors": [
+                          {
+                            "p": [
+                              286.4926108374384,
+                              35.11330049261085
+                            ]
+                          },
+                          {
+                            "p": [
+                              32.89655172413791,
+                              284.807881773399
+                            ],
+                            "in": [
+                              326.807881773399,
+                              292.61083743842363
+                            ]
+                          },
+                          {
+                            "p": [
+                              31.596059113300498,
+                              758.1871921182267
+                            ]
+                          },
+                          {
+                            "p": [
+                              568.6995073891626,
+                              767.2906403940887
+                            ]
+                          },
+                          {
+                            "p": [
+                              564.7980295566502,
+                              35.11330049261085
+                            ]
+                          }
+                        ],
+                        "closed": true
+                      }
+                    ]
+                  }
+                },
+                "xf": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  1.0,
+                  10.403940886699417,
+                  1.3004926108374093
+                ],
+                "runs": [
+                  {
+                    "text": "Sample copy flows here while the layout takes shape. Swap these words for real text once the design is settled. Every line is only a stand-in that shows size, rhythm and colour. Headlines, captions and body text all start as rough drafts like this one. Keep going until the frame is full and the page feels balanced. Sample copy flows aahere while the layout takes shape. Swap these words for real text once the design is settled. Every line is only a stand-in that shows size, rhythm and colour. Headlines, captions and body text all start as rough drafts like this one. Keep going until the frame is full and the page feels balanced. Sample copy flows here while the layout takes shape. Swap these words for real text once the design is settled. Every line is only a stand-in that shows size, rhythm and colour. Headlines, captions and body text all start as rough drafts like this one. Keep going until the frame is full and the page feels balanced. Sample copy flows here while the layout takes shape. Swap these words for real text once the design is settled. Every line is only a stand-in that shows size, rhythm and colour. Headlines, captions and body text all start as rough drafts like this one. Keep going until the frame is full and the page feels balanced. Sample copy flows here while the layout takes shape. Swap these words for real text once the design is settled. Every line is only a stand-in that shows size, rhythm and colour. Headlines, captions and body text all start as rough drafts like this one. Keep going until the frame is full and the page feels balanced. Sample copy flows here while the layout takes shape. Swap these words for real text once the design is settled. Every line is only a stand-in that shows size, rhythm and colour. Headlines, captions and body text all start as rough drafts like this one. Keep going until the frame is full and the page feels balanced. Sample copy flows here while the layout takes shape. Swap these words for real text once the design is settled. Every line is only a stand-in that shows size, rhythm and colour. Headlines, captions and body text all start as rough drafts like this one. Keep going until the frame is full and the page feels balanced. Sample copy flows here while the layout takes shape. Swap these words for real text once the design is settled. Every line is only a stand-in that shows size, rhythm and colour. Headlines, captions and body text all start as rough drafts like this one. Keep going until the frame is full and the page feels balanced. Sample copy flows here while the layout takes shape. Swap these words for real text once the design is settled. Every line is only a stand-in that shows size, rhythm and colour. Headlines, captions and body text all start as rough drafts like this one. Keep going until the frame is full and the page feels balanced. Sample copy flows here while the layout takes shape. Swap these words for real text once the design is settled. Every line is only a stand-in that shows size, rhythm and colour. Headlines, captions and body text all start as rough drafts like this one. Keep going until the frame is full and the page feels balanced. Sample copy flows here while the layout takes shape. Swap these words for real text once the design is settled. Every line is only a stand-in that shows size, rhythm and colour. Headlines, captions and body text all start as rough drafts like this one. Keep going until the frame is full and the page feels balanced. Sample copy flows here while the layout takes shape. Swap these words for real text once the design is settled. Every line is only a stand-in that shows size, rhythm and colour. Headlines, captions and body text all start as rough drafts like this one. Keep going until the frame is full and the page feels balanced. Sample copy flows here while the layout takes shape. Swap these words for real text once the design is settled. Every line is only a stand-in that shows size, rhythm and colour. Headlines, captions and body text all start as rough drafts like this one. Keep going until the frame is full and the page feels balanced. Sample copy flows here while the layout takes shape. Swap these words for real text once the design is settled. Every line is only a stand-in that shows size, rhythm and colour. Headlines, captions and body text all start as rough drafts like this one. Keep going until the frame is full and the page feels balanced. Sample copy flows here while the layout takes shape. Swap these words for real text once the design is settled. Every",
+                    "style": {
+                      "font_family": "Source Sans 3",
+                      "font_style": "Regular",
+                      "size": 12.0,
+                      "tracking": 0.0,
+                      "baseline_shift": 0.0,
+                      "h_scale": 100.0,
+                      "v_scale": 100.0,
+                      "rotation": 0.0,
+                      "fill": {
+                        "type": "solid",
+                        "color": {
+                          "model": "cmyk",
+                          "c": 0.122288086,
+                          "m": 0.9338342,
+                          "y": 0.87764734,
+                          "k": 0.0
+                        }
+                      },
+                      "stroke": {
+                        "type": "none"
+                      },
+                      "stroke_width": 0.0,
+                      "underline": false,
+                      "strikethrough": false,
+                      "all_caps": false
+                    }
+                  }
+                ],
+                "para": {
+                  "justify": "JustifyAll",
+                  "left_indent": 0.0,
+                  "right_indent": 0.0,
+                  "first_line_indent": 0.0,
+                  "space_before": 0.0,
+                  "space_after": 0.0,
+                  "hyphenate": false,
+                  "mojikumi": "lineEndHalf",
+                  "burasagari": "standard"
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "swatches": [
+      {
+        "name": "[None]",
+        "paint": {
+          "type": "none"
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "White",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.0,
+            "m": 0.0,
+            "y": 0.0,
+            "k": 0.0
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Black",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.0,
+            "m": 0.0,
+            "y": 0.0,
+            "k": 1.0
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Red",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.0,
+            "m": 0.88,
+            "y": 0.85,
+            "k": 0.07
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Orange Red",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.0,
+            "m": 0.63,
+            "y": 0.85,
+            "k": 0.05
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Orange",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.0,
+            "m": 0.4,
+            "y": 0.88,
+            "k": 0.03
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Amber",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.0,
+            "m": 0.3,
+            "y": 0.76,
+            "k": 0.02
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Yellow",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.0,
+            "m": 0.06,
+            "y": 0.87,
+            "k": 0.01
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Yellow Green",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.03,
+            "m": 0.0,
+            "y": 0.85,
+            "k": 0.12
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Lime",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.29,
+            "m": 0.0,
+            "y": 0.68,
+            "k": 0.22
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Green",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.69,
+            "m": 0.0,
+            "y": 0.59,
+            "k": 0.29
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Emerald",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 1.0,
+            "m": 0.0,
+            "y": 0.53,
+            "k": 0.43
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Teal",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 1.0,
+            "m": 0.0,
+            "y": 0.47,
+            "k": 0.59
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Aqua",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.81,
+            "m": 0.0,
+            "y": 0.36,
+            "k": 0.29
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Cyan Green",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 1.0,
+            "m": 0.0,
+            "y": 0.07,
+            "k": 0.34
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Cyan",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.82,
+            "m": 0.24,
+            "y": 0.0,
+            "k": 0.11
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Azure",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 1.0,
+            "m": 0.4,
+            "y": 0.0,
+            "k": 0.26
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Blue",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.68,
+            "m": 0.66,
+            "y": 0.0,
+            "k": 0.43
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Indigo",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.73,
+            "m": 0.8,
+            "y": 0.0,
+            "k": 0.61
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Violet",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.3,
+            "m": 0.69,
+            "y": 0.0,
+            "k": 0.43
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Purple",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.0,
+            "m": 0.73,
+            "y": 0.03,
+            "k": 0.42
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Magenta",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.0,
+            "m": 1.0,
+            "y": 0.41,
+            "k": 0.38
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Rose",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.0,
+            "m": 0.91,
+            "y": 0.58,
+            "k": 0.17
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Pink",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.0,
+            "m": 0.87,
+            "y": 0.49,
+            "k": 0.07
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Brown",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.0,
+            "m": 0.11,
+            "y": 0.23,
+            "k": 0.22
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Tan",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.0,
+            "m": 0.12,
+            "y": 0.24,
+            "k": 0.4
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Coffee",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.0,
+            "m": 0.14,
+            "y": 0.24,
+            "k": 0.55
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Chocolate",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.0,
+            "m": 0.14,
+            "y": 0.22,
+            "k": 0.67
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Sand",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.0,
+            "m": 0.21,
+            "y": 0.45,
+            "k": 0.22
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Copper",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.0,
+            "m": 0.25,
+            "y": 0.51,
+            "k": 0.35
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Rust",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.0,
+            "m": 0.3,
+            "y": 0.59,
+            "k": 0.45
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Walnut",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.0,
+            "m": 0.35,
+            "y": 0.69,
+            "k": 0.54
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Espresso",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "cmyk",
+            "c": 0.0,
+            "m": 0.42,
+            "y": 0.8,
+            "k": 0.62
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "White, Black",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Linear",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "cmyk",
+                  "c": 0.0,
+                  "m": 0.0,
+                  "y": 0.0,
+                  "k": 0.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "cmyk",
+                  "c": 0.0,
+                  "m": 0.0,
+                  "y": 0.0,
+                  "k": 1.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Radial White, Black",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Radial",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "cmyk",
+                  "c": 0.0,
+                  "m": 0.0,
+                  "y": 0.0,
+                  "k": 0.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "cmyk",
+                  "c": 0.0,
+                  "m": 0.0,
+                  "y": 0.0,
+                  "k": 1.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Sunset",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Linear",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "cmyk",
+                  "c": 0.0,
+                  "m": 0.3,
+                  "y": 0.76,
+                  "k": 0.02
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "cmyk",
+                  "c": 0.0,
+                  "m": 0.91,
+                  "y": 0.58,
+                  "k": 0.17
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Ocean",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Linear",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "cmyk",
+                  "c": 0.82,
+                  "m": 0.24,
+                  "y": 0.0,
+                  "k": 0.11
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "cmyk",
+                  "c": 0.68,
+                  "m": 0.66,
+                  "y": 0.0,
+                  "k": 0.43
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      }
+    ],
+    "swatch_groups": [
+      {
+        "name": "Grays",
+        "swatches": [
+          {
+            "name": "K=90",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.9
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=80",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.8
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=70",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.7
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=60",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.6
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=50",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.5
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=40",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.4
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=30",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.3
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=20",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.2
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=10",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.1
+              }
+            },
+            "global": false,
+            "spot": false
+          }
+        ]
+      },
+      {
+        "name": "Brights",
+        "swatches": [
+          {
+            "name": "Bright Red",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "cmyk",
+                "c": 0.0,
+                "m": 0.89,
+                "y": 0.85,
+                "k": 0.0
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Yellow",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "cmyk",
+                "c": 0.0,
+                "m": 0.1,
+                "y": 1.0,
+                "k": 0.0
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Green",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "cmyk",
+                "c": 1.0,
+                "m": 0.0,
+                "y": 0.49,
+                "k": 0.1
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Blue",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "cmyk",
+                "c": 0.84,
+                "m": 0.53,
+                "y": 0.0,
+                "k": 0.0
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Violet",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "cmyk",
+                "c": 0.14,
+                "m": 1.0,
+                "y": 0.0,
+                "k": 0.02
+              }
+            },
+            "global": false,
+            "spot": false
+          }
+        ]
+      }
+    ],
+    "graphic_styles": [
+      {
+        "name": "Default Graphic Style",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0
+                }
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                }
+              },
+              "width": 1.0
+            }
+          ]
+        },
+        "id": 1,
+        "unit_box": true
+      },
+      {
+        "name": "Black Outline",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "none"
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                }
+              },
+              "width": 1.0
+            }
+          ]
+        },
+        "id": 2,
+        "unit_box": true
+      },
+      {
+        "name": "Heavy Ink",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.105882354,
+                  "g": 0.078431375,
+                  "b": 0.39215687
+                }
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                }
+              },
+              "width": 4.0
+            }
+          ]
+        },
+        "id": 3,
+        "unit_box": true
+      },
+      {
+        "name": "Sunshine",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.9843137,
+                  "g": 0.6901961,
+                  "b": 0.23137255
+                }
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.94509804,
+                  "g": 0.3529412,
+                  "b": 0.14117648
+                }
+              },
+              "width": 2.0
+            }
+          ]
+        },
+        "id": 4,
+        "unit_box": true
+      }
+    ],
+    "symbols": [],
+    "guides": [],
+    "grid": {
+      "spacing": 72.0,
+      "subdivisions": 8
+    },
+    "raster_effects_ppi": 300.0,
+    "images": {},
+    "next_id": 7,
+    "metadata": {
+      "author": "",
+      "authorTitle": "",
+      "description": "",
+      "keywords": [],
+      "rating": 0,
+      "copyrightStatus": "unknown",
+      "copyrightNotice": "",
+      "copyrightUrl": "",
+      "created": 1796010055,
+      "modified": 1796021934
+    },
+    "last_view": {
+      "name": "",
+      "center": {
+        "x": 306.0,
+        "y": 343.9802955665023
+      },
+      "zoom": 0.7689393939393939,
+      "rotation": 0.0
+    }
+  },
+  "images": {}
+}
+ VCBLOBS %PDF-1.7
+%€€€€
+
+1 0 obj
+<</Type/Pages/Count 1/Kids[6 0 R]>>
+endobj
+2 0 obj
+<</ProcSet[/PDF/Text/ImageC/ImageB]/Font<</f0 3 0 R>>>>
+endobj
+3 0 obj
+<</Type/Font/Subtype/Type0/BaseFont/PUJZMF+SourceSans3-Regular/Encoding/Identity-H/DescendantFonts[4 0 R]/ToUnicode 8 0 R>>
+endobj
+4 0 obj
+<</Type/Font/Subtype/CIDFontType2/BaseFont/PUJZMF+SourceSans3-Regular/CIDSystemInfo<</Registry(Adobe)/Ordering(Identity)/Supplement 0>>/FontDescriptor 5 0 R/DW 0/CIDToGIDMap/Identity/W[0 0 653 1 1 534 2 2 504 3 3 829 4 4 555 5 5 255 6 6 496 7 7 200 8 8 456 9 9 542 10 10 467 11 11 292 12 12 719 13 13 419 14 14 544 15 15 347 16 16 246 17 17 338 18 18 544 19 19 495 20 20 249 21 21 555 22 22 446 23 23 547 24 24 504 25 25 527 26 26 467 27 27 311 28 28 425 29 29 249 30 30 652 31 31 553 32 32 594 33 33 579]>>
+endobj
+5 0 obj
+<</Type/FontDescriptor/FontName/PUJZMF+SourceSans3-Regular/Flags 131076/FontBBox[-55 -224 753 724]/ItalicAngle 0/Ascent 1000/Descent -326/CapHeight 660/StemV 95.4/CIDSet 7 0 R/FontFile2 9 0 R>>
+endobj
+6 0 obj
+<</Type/Page/Resources 2 0 R/MediaBox[0 0 612 792]/BleedBox[0 0 612 792]/TrimBox[0 0 612 792]/Parent 1 0 R/Contents 10 0 R>>
+endobj
+7 0 obj
+<</Length 13/Filter/FlateDecode>>
+stream
+xœûÿÿÿÿ çí
+endstream
+endobj
+8 0 obj
+<</Length 497/Type/CMap/Filter/FlateDecode/WMode 0>>
+stream
+xœm“Moâ0†ïù³‡HôÀÆNhhB‚@$ıP©vÏ!ØHÄçÀ¿_Ù¯¡Õj=±gÄ?ŞÓµ2Gf?}ğ`Æ¾æiñRuQoM=¶¬í+³bu‹êzSl©Øo÷º±Qïu}ßrş—²ás£¿\*ÆÁš6ŠãÏÆ^xAï‰öŠµmì•ÄCÇ¿¸£$£8ŞiU˜Ö57DI¨AÉ{oê[:5Zõ¡]İH¦¤šÚòßº­:?ùp,·{}2”!K]È$"J>øÜ¶¿ÒÄ7ö@ŠOˆ¼õŠûFŸirkö[ğ0vİ…]“$ü(kåÿ'ÿZµLI¾K’_CŸ×ÃÉï£n Ñbm]Us_é3GK!„XÑ²,Ërå*şÏ2L;ê?UïÓåŠ–B<f+O©§\‚2Ğ4ó4 GÄ
+PzÍ=¥!ó	±PáT‚ÖXó´A,ˆÍA[PXe‡Ì'P‰XêIº"Çš~ó~sô)ƒß¿t
+~a^y¨'á—‡Ìà‡>%üf¡Bğƒ‘„_Šı”Áo‚_Šı”ğ›…zğËá—¿ün•Âq¶ñGÎÖ¾»ã÷ÛV}ÏÚú+î¯–»Gæû[éLçfùŸd·÷êè­üÙ*"[
+endstream
+endobj
+9 0 obj
+<</Length 6881/Filter/FlateDecode>>
+stream
+xœ­zp[ÙyŞwÎ½¸ ˆ	âE|\ğ I\€Á×Š	àK|
+¤$@»’ ‘%kõXŠ’öáµ7Ö®½¦wSåÑLÆİ6™ÄÍŒûòåÚJÜ‰·nÒÊi¼IšmO:©;ÓQ<Ó$*íØI–ìœ{/øĞJ»ë4àç¿çüÿşó¿Ï%@ Øğ
+t.İ\—ıKõg ü;€t¿¶zù\‡í6@¾8í«Ï¾p~åw>ş"Pù#Àÿ‰+ÅåĞ7şğ€Èó z/\X)Z·L% Â ´\¸¼şüğ»æ#@ä] w½ºT¼öî¥g€Öe G/Ÿ¿F¾[ù:ĞÊñå+ÅË+w+ıµ@ëïÒ©kW¯¯Ó­‘_:T 7¯­­\ûö[/èø@Lø‡øœÀ	ŒaŒJ ­ŞÙÂqGz €}kg‹<ÜÙÚéØ[ÛÙ¢÷Éƒ­¾JßÕÖg0Œa$¡¿K>Gˆğ}—ÜÆßìíÁw¨ÄwÚÙÚÅ ŸÛ¥I“Û»tûd¡_ß“†~]Û/‚!qzü×9üÏô.?u—Ÿ ¨e~D`Pe†ã¹Ñ¼,OİƒóØ“NåXw€µæçåã9FCÅ_·À‚¥%å\ dÈ3¤•Ì&Ò…TŒ•É…ó1FU%¨cLPåå»‚Ç‹Tš¹Ór¡*QO:U
+	iFÓ‹ÏËÌ®0šN—™8ÿü&¥4]H±àJ}Ïn:½$U/3šVR›nâNR
+Ã|n%¿é#3ÆD•	QæMçø~Ì—NyYfoÏ31|j³•8Ò£K£LÍ™ÊgŸÎ•``#'³ùù\%ó™õs¨?Ÿ—K:vq™µÎç‚Æ“Ì:ùz'Ç|{>'Ÿ—76Š2«˜Ï2“ùZ‡z9Ô[òù|€Ñ³§—²9†)döt`Š5r¨qªx¯
+Kã	çòùåb‘h>oœ //3_ZIåcÌ¤Ê£2CÅe™™Óó9fVRÌ¢¤Á`‘BŒIšº™•—Kæs)™/òãtñù_f-Œ.1S{Pf–´¼!o0-ušBLËæÅl>§äƒy™%rŒD\/†(1fV™5İÕÍlQ™UI)2ƒ’*2zî<#KŒ˜¹=Æ¬ªÌ¥u¦—î‰8's,YÈs”BF“¶Bİ´:‘MµwÇ¦t$»Î…D†4CytC)r£jÊF€„É–ÜUBJ1£oáx9k™ÏqâäãˆœÜÿ•Ô]‡Âè|.P‚ùö`ŒUª%JGÙr1cU*#Yf•é£œÌ*•TUñ§lNfUš½\ªÌª4¥È÷D,m(EæJä‚Ì\JJ‰±juj1W—3ùæXQ1·:u,7µ O‚ùæÖæ=j	Õéã¹Ruuš‘bŠ¹¢<ä¥J•üO¥ñ)2Bó¹WC©™o[ÕT)–á€¾ÎIhH›É³Êô8«J=h¬'˜°¸•#i†¡MBˆf-¯ŠèèbU+)y”9•s(ÌZHÉ…¯ÖÔ¸àF*•âğ()FŠ%%Ê>4çcÌ§–àÆ˜_->Ö¨%ÊÇZµ$ğ±N-‰|¨%ëÕ’ÄÇµdæc£Z²ğ±I-YùU•²ş™T˜ZÌ)rœ‘Ó<ZbLİ·èÛ]|N_Œí[ï.®é‹²
+V}â9)ş[ı¨üœûÏTK£1Ö¬–µDùØ¢–>†Ô’ÈÇ°Z2ñ1¢–$>¶ª%3ÛÔ’…íjÉÊÇ¸*jÛ¡ÊVSÓ
+#îE„qî³*ëˆ²ö;¤Êò¸ük*Å~…'öÄğÓw•M\rJ£ÜãØ¡ö’‰xGsyí”‰}êyN·*÷h’÷¨0pFß¿'#ÑÇÊÂçáû²V—3CJ©›xùY{UyP‚üébŒõ©qÿ`Œõ*#é¥ş{J-QøBr\ç)ÑĞäÆÆ¸2®åÜ¹ ÏºJj³Ÿ¯§=Æ«>æWRL11¤¡•ìH1[:º²Wdyp£?Æ¢Éq“”T[fS’ÇrwEÙ$îŠaS]>Å3mEZŞP4
+e¬À¤ô£áZàÙN¯Jbº°¬0Sº¸<Ÿcbº`¦tgºGiŠŠ,31¬Œû
+«HñŠU‘Öv)ÈÛDÑsª”.pc˜BEfzW&†¹!.„*,™to¯|Œ–u!Ë23…](ƒı1vdw‰UhëcÊ8ß”[qhW…ü0º¦sqyP	jõÖ˜”¹\†)˜b¦ĞäşŞE7âã¼İ°–Â]~xŸ$é²¹
+¼ÁyôÈe'UEs-1:7Èæsò`>^ê$hŒXÍæ¬¦KûAi•~Ğ†•D7dyûØFÿ“Q™”³ÎhŒjGæşÖ5_dv%¥;¨"Êq¥ßà?¦–*ÄPªLòºôø?”ó3ñ<6¨ô‚ûü%˜7äWK8-keB-a ä6ã‚§ÙUÁ¤ÊàÕÃ~<ÂİqÖÛcGŸ0?¥–@<nÖ×cÓ*{ª=Æf¸G9.m(Å²¶fUîĞl&csê&0±yu„ÇÔM¢ÍdÕM¢Í,pœñhŒ-rç88Áq8pR½ ±œz—·NÑË«w‰>wJ½Kô¹§9áĞ3OƒNs<:Ãñ4è,ßs4c¾'Š|Oœã{r`‰ãLDcl™ãp`…ãpà<ÇáÀª&W&c4¹8tQ“‹CÓäâĞ%M.=«ÉÅ¡Ëš\º¢ÉÅ¡«j	ƒ»¼¦=±d4ÆÓÁ‘hŒ­q¥kO©hŒ]WKÄÀY×AsCÃ!ÎMµ„#»\oiOÅó:È)^ĞAş¢Z"ÂK:È>®ƒáeµ„¡]~ŸĞ4ôOê GE9úO©%b |J9Âmä¯ª%ïò{M{ÒĞ?­ƒı3:ÈÑ_WKÄ@ø¬r„äŸS7mZgË¤À¦H…ÑœóùT”YV˜Ğ2ÿ|¹XÇ`B =ôç!ÀŠJTÃ‹ŞdÂëqW»ªÌf*i …°
+J=	JÉY‘Jæ §Ã$B€à2IşhÂt…‚‘ˆbîKôõ)~¡/B\æ<ùïÛw™ì{{ÅC©?K½ğÉO’Ü'èÏ¿÷ìáWWWûÌ­[Ûo>øŞvyç{ Úw¶È_Ğ· âP2¨‘p!Aé‹3 E‘ /a– ©¡Æg‘ ÕäğEMÍáHŸÏ—èêíé‡#‘8íéîíMtùüæpXi–¼ŸÏï÷ù¼I"Uc7¢J±{d¢áPÓ™¦¡ÖÓƒƒËÍ±¦£j_:ØUwz`ºwÉŞïµt6·Ö;Ûœí©®¹˜ªô‚İjS[­µvf²ûx@‘ØÙ"%òuá_'NBhS£ß!™DB§§˜u>—¬!Ú)^‘ˆ(¢(˜¨vÀ³Íç’õ{ë„’I?k`Š¹?Ç“çóù¤·>@Õ‡|Şê*›u¤ÎìğEıÍáîŞ¾nMEæˆ¦0¯K‰(’éêíëqR¯Ç÷#Ù;oUG[Û6ÈÍK‡óó³Ğ2çW’J¶ĞÖeŸHe]M½Š\İïo½üôö;ÜĞ–‘›n[å¸Üªp»fúWä!‚ø'I«\S!pËŠñé¢RB[3³I„BY-uà³…)!äåî ÿ R®* A•jÅİÒâ²:¢	WÂŸĞ]¦¬WwXi6ïÙŒY§£ıÃ•áYuj2«Æ{3Yµ£7CŒ)‡Ô¶îâéíß%m™¡©í_6îÙù[ònÈø÷ÉJ˜ĞØ@E“‹PQ0ôĞ “	EB¸Ğf"Šš5_š‘ˆ ¼°« v&˜L¤~¢Ç"º?œÛG`Äuäñz€@­GöÊpÃjqYµQÿ®x,)ÍáˆßëÖÂû×çãj
+ÎEÏœ8Ûßœn¦·çF›†[‚Cß¢wûë[?ó\öæPcİñ/iõÔüR³¼Sï×â?»ó×ø#zND’-J¦AÈÍPŠ¢P{«Å$ÂIœ¢á¿®„ËÃã¾Ï/}1Ş–uVˆfÉVm}ª›.¿÷î*B†, ˆíl‘ß!a†Œt2Ù@Lb#¡&:ÑDÄU‰ B‚ğ2×-š	¥/ÑY«… Pë÷¹*-²U6‰0³Åá‹’fI2'ºÃBs˜‡¡sPKA}~I"Oµ™ßŠ\^é?³Déö×¤ÓG”#µòùRC²{üèöèàõù¹µ¡_pÔØ³‹W¯¯ß}â;[äKä!êÑ—ì¶JjíT u‚0Í±n7Â¾Œè÷V9­fÔ“z##†æ@ËÒ¹G.\ê­mswÈÑÑÖÅtğ°¯¥qÎ>¸6Ÿ]”k»\¾ãı«u®…¿´ÔdúKò• –l‡ b˜·!‡«J“$à
+XÍ¨$•ÒAY4¯‰”ıÅëñ‘ÊÕááÕÁóÃÃç‡gf†‡fg)×²ókƒ™Õ…ÅVA`ßé ÿ‰<@:“±ª
+Q T  tZ ”ŞÒJÄ9.È\!>¯İf6ñdÇâ×JW@Ÿpû|Ü‹ûÜ	ÁIOU5Ø««]m½•¶ÿp|ÉVkmŠ“ó_uuŒş$&¥XùÓíÿÛ4Ñœ‰ã½‡Ó1Ô d˜¾/ŠÉ
+¨g|¿‚Fİº9Ãó°V9	FIº!Í’Ppá/>f5Ÿ¬à…×Uİ¢¸\G}4áRzúzºk*Í^oÂ«¸
+£“şöªêÆÚÌê*ùÕ!ÓÌÑ“Vó õÌLzû4÷£€~•<@ÇT}•$ ÓF¶4‰TË‡z*tÕÖº$G]4±_9ûÔ¤á0/fá—>sbÜâ”DK¥eâÔ¤µÊ,ZœæñùÛ—F¬N‹h®´ÛLE"© ©İÕ±9f‚ÛÇe«ßÙ"·ÉC´¡;y¨†´V®Á²ê^~¤ä7|‹„6Ò¶gÏİ’¯UüßßH¹³ıAÏ™æ°<ëì”»ê[Rmù¹Øl}¸¶/…G£msöP°³®>ÖTôW8”Ö¹¦šjO{}°¹ÊÑÒ§FR­F#ß¦÷áA<u‹Ôh‘nÎì‹‘Rzƒr•zàQÜ-ºJ]	¯ù@Q‘Ì®lVPfºfÆ³jgh Dïc9ØQ®á¯å=Ï‡pá›z¡°WU‚@É´•à¨QìV¢ÏÓi£Ä;ˆ’ÏçufÕZjÕë„HöW^Ÿ^!v3ÍŞªû	tO"á•ÄÀWK‹Ëä¨İ«´†©ôÊZ3ÑŞà¯¶¹+›ÒµäA.Ş[1&]CÛ÷d lÒ¯Ğ0x.’Ğü’æİ;MÆè§àÇÅd…‡HÄK ñTŒ\Ÿ1BèYQÏ’„sf£©âëTxíIëù¤— ºÊa·UX-fÉ$ÂOü–rÍQzúúZî¦Ô?›=21]1zûv°İQït¹;¬ùIR1dzë­ôö–zÈd>\aã2Oíl‘wÈxğæW\vJI¹rZàª='lıÆ’(ŞĞ×v†¥|"7ˆ‹ ªÒé¨àµÔC<Ò£µÔ•Ğ»ÀïÎL,D;ÃÍÜBÍÓöâiÒ½ıíÌP$JòÛuÓ­{^ú€Ş‡íÉˆ­Â,ˆüXzlpDa7,ì°W»ËnàJô%Ìn%böf³ôg~åŞ©Ÿ>Eïo7íüÖöŸüï½¢ñÙÙÂ=¬Á†º¤_Ë´œÌ&ØˆMØmdõ"ür­¢ÔÖ(Š]	4(JC€;(:v¶Èwè}­ûídU1¿Š&:]ED2UnÃxÂ>Ø¡(H¬|Ik¹uLé€]>„ÛG`Ämå÷zˆÑ†U:v‹7q—=Ñ(ğ‘Ã`‘®¾İbÿ£§¯ûÚ‡dq!cê§k“ƒMO5F†Ãcö×^˜»>ÔX·ğµ÷úŸªoMo×û;úO.éöt„‘¨E8©xœf"Ri#Ş÷lY‹ÚêÚjÍ–}‘„ß¨}	³_‰ÅÂìü¥ŸËØj¢Íg8ñsÿ,?î¨sŠ{jû{—ÜíO»ûÒ_ıà9ŸêõFıÏ•³,y>û· %Y#>´nG¢œgËñ¡§÷¥ár|<ò‰D\ç÷%ğrÏ»/gÌ‚2»›ÁµKÀ. ¶#“ï“‡èÂfI(i9¨(MJÔj*ß{mD‚h’Ä‹0›ËWM(4™¬gaµŞ˜±‹Å
+|r×»R—½ˆ…–ÏHëşÿØùï·)×ª’îNŒg†g“³‡ûCİC±ö–æ@]mÏƒ.ÒåØ»“ö„÷š'¼ŠWo•æˆŞÌ—a_;i\Eø½DÃùaşZ8X]Ûì®‰t-ò´8¾¸âªéœïŠ4;ªC‡Î?>xeºıÈ`4:x¤wl1Ñ±èVÕÕL}73Üô”O´µÖ7Å¢'í™m7›†ÅªÎ`bºÍexü}GbÓ¤4ÜÓ38ØÓ3¼ıú‘ps(ºÛ½‘¸G§ ò'ôlèHª¼á©°ÊsØY ë<5›ÎJÄdºaâádƒÍÅ?fG€¿Rñyñ½§È‹ÛßùñÉ!zgìñÿ3®ó¶Z'ì@0Ù(‘½ å°Ÿ8j]¢£æ`O'|íKÇŸ±ùm¢Í_ñÌ±El¿eBQ&Zˆg›ßšAĞ†?&•¤“pOòù³”ğ·?Ú›Ááöõ$¼mşxxX§kÈ?"`åç•oˆ)/ä¬V@©pÖh Xa­vé	¤‡(=A/	z›ş™Ş±¨äVZİşlZçİ±sÿk¨FC²Nä¼ùy'µŠ àf[ÂÔQõGz{#R³²¯"¤=ÑNB%Z£´ÔÊ¡±Ñén%õ¦îX²hØ‰vivŠ$[øP â*/3ë3’i·I>hşÒ+áR\A×©rhqqû÷èí?'î÷®‘íÿ¬×œìÎù[½æ»ï•Ä$h×ï3mòşi¢O»‡ı>Äİ^n·Ø·X½'”®òU—)]çö=RºœvŞE•K]§˜•½¾xÿ¥¿D mÍ“²`Neip®õì¹³cÚ[„¤"Ûƒ]ôş7r‘O?·pshtÿK­'Ü¢£ô]´‘9£ÉÕ¯f&¡‰X «E,+ı‘›¾â~ÍãĞwµ…I ‚‰¼Â£ÜD…‹fÊ½^âPç,ë9»Z­İÖ²-:>˜ÄNl¶e2÷OºÓO¼	·oäÛĞÖiiV\.ıê°4=îúhÌ£Îµï^¨ÏlVd^}µ¹İÑh¯òtøgü›İkê°ıÌÌë¯§·ÆYÅ!³íÔqè·VÃôì¼ÿĞûI#½­@/Ix/)˜½§â:ó­??ı[ÏÑ;Û_%“³ı1rüµß×ücç›ô(úèWx¬—¤åw
+|¹³$8¶¿±,IÈ¸ö¥’š¦¦šš¦&z´¡¶¦±±¦¶¡ÜÿâäÔ× ^BoÙ}©’‹˜Í’zåT€à˜«øÁ?½t¶rğ0ü-8¾;õÔëÚxlrã½ÏoÇrUøM5¾¯ÆßS}oû7 Ë/¾÷ùíÃ–«§ıŸú&òÔ‡vò#$„#ÈÒ(²ØA–ü%b¸ûˆÓFÄÉÂNZPC5äWQOedÉÓÈâ‡È,j¨Œ)òÈâÇ¡Qtß„“*È’!F+qJ£ïCù"šğctĞ7pŠ¶!K9mš[qç›ø¡¦	|t“/Ó	z“¾Cßj„SÂ/Å¤ø‹â10M_“BÒ‚tËì0O™K–’åXÖ6ëIëkÖRÅ%ÛŒí%Û?·}İĞ[Ş€«°‚b¯âM ßrÚÁÿ%ÁËŞ¯@ ­ ŞĞtÇa‚:¼aÀNüš˜À—XÜ‡cBgÀÂdÑ€Íøò¢[PA«ØŠZgÀ6tÑ.v2]6`'ºM¯â‹Ñ…Nt!#XÆUœÃ
+d´âÖ±k8Œtà–öGq'%\Ået *dÜÂE¬ãdd±‚ëXÁnbË1†«¸‚uÈ˜E—ùrp7°†%¬ÈµûŸ cE\ÁuÈHhüVqÏ¢ˆ5$G'zĞ…Œ ƒæ0p€ºL›@ìZb)Œâ„&áu\Ôd“ğ½€«X×Îw7!ãâÚo'pE\ÂŠ†q+x^“·qôjM’ƒ§½¨´ëXÓt¼¢í³†Kqç±ÎEMb®mştW4İëº^À:ŠÚ“Îó
+–Ñ«XÓ8é4æ§»¡Ye5ìø¾=æQÔd•‘A2&Üîëx×°‚E\0Î·çüôç±[Ú÷4ğ,.já:ÓOÃw]6$.Ÿw“˜†Œ9ÿ•œ§pà~ù¨Ë¶”÷Ivpß={ÜD5‹Ã³ÚÊ—skaÇ4x‡!?¢ëXÒt{ëšv¹Ï"®Ùb˜Ã¦‘äÃu´¬ºÕÎáÆ®İõÓq{óØÁdLbA®…Œ”ö<‰M#'1‰EL`Ç±¨= ‹,F0‹ELbT£C–ÿ‡s˜EF£˜Ô`}mLóÈYä!c
+“ç½bèG·kšô×5Ùu/¼ˆË¸¦éœKÎÏ¿€í„?¹…eœ7¸–i¯k4K¸ˆó&·.×
+½"V¯à8k¸¬é²ì{ñ¢{_Õcio}Wµ¬¶¦Åç*ã#–¹·ê2é»ş¬ÿ{ùïèµÏÎ;èzìwÉ[ø·à‘Á<0‡	CÏ`§pS8iœD³paOã¢yTá4*Å(¡ˆßÎŸ]7ß¸r±3ÑÙ`êîgs%B~:Ïˆş§k%˜SIÛ?ÆË—OííÚŒgÃò)qÍrÎrB:*¶¨æÑZa,ı¬ôiú¢ô1éq^LI	S+Õ–ªR#¶æ·å·ëß®yÛûvõÛÎ·mIkVØÚK¨MØ|ß_üu^m3¥òú±K¾ãÏË™R+¾g>L>PŠğ©ß°¼"&__Z,/ğOÒó†ô*]—–¥œ8-JqS˜Zí÷ÈÎkL|³D‘¹kZ–á/€ÿ™*Æ’
+endstream
+endobj
+10 0 obj
+<</Length 4738/Filter/FlateDecode>>
+stream
+xœÍK$·€ïû+”›ç°ŠD½¯rÉ-ÀŞâ\` knøÿ#è™é&©©®Zçâ¶=¤HQ,U}E•ô›ñÆg¾^Jóï_Œ³!…ZcşøÛ/Õ¦äK0œõµ€ùÅx-DˆŞølŠ5dóİÄb³ÈÑ $[R(Ş|7l*	\1>¹Õj¾ï¯–|Óš­1„d¾›mó²iŞæKxl¶¶ƒlcj-]%}r64×šiÁ6çc‰æ»B¨ÁxW¬óùİT®6ù”’ñ)Ûšr¾ÊvúõıË¾¼~ùû—ß>­Z(L‰Á¦š?‚ä VW³q¶]F0ÎÖRr,!^ãöå/ßŒ3ß.~uÆƒùöúlg¾ıòŸ~vÎıìœÿø…ßğñ?~ÓÇoşø-/_½¯6‡à ¿7ò¯ğïÿöûMù%¾ÿ_ÇZÎdâ÷›ÎëÛ?/3Í›3¿¾¼x÷ÓÚÑW¬NŞG¾o»+|oñ=ª¿Şºö ÜæÀà=¬÷Ñğâ+îè$Nâ1¡½…áößååŸßşöå¯ßxæŠ)Ğ¬?1_‘ºZ^Bµ>úq>6:Dñ•ŒÅcî@"!¥F}¸ßÕÇÂ(+_|¤K“Î=ˆç—rûßù…õŸkß’¬‹s”Yv3Q|µ\ğµ²ŞmÀÍ£|Â‡ñ/ğùïı«öæ— ‹sŞm9#ƒÿt<À-İ'«¯øôØ¢u¹”¿Ü»4 y¬Ã"K%pjÜlÌ¼€áß.CÒ™ª
+–ıéõƒf#|^hÎ$!­Éı¤«vÏàÈo&!½Í ft!,³2:ßÀçl8e–Ì[Ÿ\ŸLªİĞ?nÑš-ùò’îSS¶æBO‚w/æé~éŒõ¹s÷xñwÿ<j_—±ïŠ¨¹PPÛüâ"òºY~èÚ}"»¶¸Vo)ü`­Ÿ¤Å†ÚZ2¹&ÛNLÒ‡	ÑB*Õ¿«’t¼İzî—\Gû6|¾|Æøİ¦¹7;1Î²”?õÍ’Ù€OÔDƒNÔüQhüé>w?n¿CkÈîø{ÿú»µÛ+zmàk%ä*"³èİ@ÚÃ¼š©›l†«ÉÅŸCR›/8ëjü¼SÜn³—èLç";EÚnäsñC6Lu‚y¶ÑGh¦ÊäQVÏ®§<Ş·¦Åm‘v0À+¢ígh°.¹dr*'aY_HÑÕÙPÂCcÅizÑ~fÆ´ôŒĞ³3ëƒ„j…1º,GECµİô«Í¦ÚŠÉÎÁ¢);mÑ–Vƒ×³3UU>Uam	;sƒã¼¦¢Zvf°›8©å=ª%H VÙãÒö“=Y—¡e“¡K[W‡K°)¹çfÜ°›‰?BjîjI¡™xªffÚÀì±‹>É²Äî)(ÛMÑÒlŒÙdN!­ƒp9ÛêŠ]Á2WÎê¿zOÜXTOÊ[ã é–ÆA°Ô7!¿²àc¿øœŒÖôÚOy°|J&µëÃÈáI/bdŸ-”X£ßAdª¬ d¦:~ª ¢J>f–èhÚŸp+U™LOtT­¼
+fe9p4²vÓ?GëbÉ&ÕtjMÇÅ	,¸›Š‹±’¢ÒK¥…^¬§©ó‹Ów(Dv§ÊËÌ©‹¼¸…Neİ€j7cS°%6(&w4ÊyøÚ«èÒ-r* ¦ÊVeÒ
+X¥ºÚ Vá*79Oq$«VÖ{V "+µ½Y‰%­ µ{uDgkp)š”ò9Ù‰mÖEAZïÅò¸Ş‹ÿvd½—X×{‰GHkrWéª‰ë½ÄY=»‚Ü}§eŸ­ÄË?_!Úìk5)úÿc~õÁB,!Z±ä‚^‰´n’8Õ{êF’ztí[†G®4*n¥É°•E;Å9É¯¡ÉË`’d†%»—•6ÖŠIPN*cjŠºÎæäÁK
+TV	­Ü»÷,ÌÊ­Tg65?Ó[M¹•÷CSn¥ÚÇ—[Yß6°’´!ÃÊÑ /±’)Ê°²wúlÎ×õàÉ‡+¦û|ô%¨©°F›Z.’Jİ©°Rcê
++j`§ÂJú «°ŠbÔ«°"EP£s¤Â
+œäc¢¡I¬-‚ÉıŒÓ£$m€Îøİë®_fÄÖL¼.ô=áyd‰ÕV—]~²ÄŠ•X±J§ÄŠ–I]€ÑŸdHÚ!BÒøÒÕ’$ñTÏƒğöQ°è“ôHÓóxdu½‰!†ë;ıPM¬ñX`l®)UñRa,¯^*ŒÕçK…‘ìFt`í2–Ğ•@Y0t5Pæ°ÊÇ »Öyû†5‹x±†l/Ë%Õ"^Ö+ï­"2‹–÷˜­U´eËk†äšÕôVµ¼–õCÁ{£©.Ä
+&ævÎ2ıã¡²y›ZˆŸ­n@%iC•Ô°*™¢°VIô´G-NÒxêy›Óiaƒøi±@>a .ëÁQAO¥éŠW*­YòÊ‡Fµæ«Ë½Ê“o0'ù– ›˜ÒõÅ¥¯Ç¿¹TfzûŠ©Õá—©Tâ@ö£¶÷à¶"¡?u¯—üÇ¼€q#@Ö!öÇtÉ€}5)Rgõ8
+rïÑ…È>É,UOAæó!TQM[)åVLŒşœUY«R¢³Zka¯–H´gÅD,ºQMìÛºtõD]A‘ú&¬(²à¯JŠXAPSD
+²¢"qJ·B•öH±BuŒIÜ´+T©¥E˜E+TWB¯Ö¿ßQÍ
+UÖÍ
+Uš?b…êu2ôÙG!Ÿ³Üoo7¢+îúÛAºRÒìED…ÔGôT;a‹óˆ°ìÖ>DÔœ~"ÔÂÎ
+UÚõ	uYní(K¥éÚQ*­Y;Ê‡FõR«ËÖ>‘|kGitŞÌJ®äT²‰Ny³ õE°×½è\~Šúh+ê£:œúˆÄ’ú˜0üÛÔÇú!¤>êÒÏ÷}5)õQgõÔ7
+rúˆì“ÔÇRõêc>B}ODmYšã	¨™…G3X(ÎWZ9u_nM’­P|Û@ÒB§ H%t@ª­, 2÷„@fvY $‚ Ö ©_º ë•¢ ¸ŠÈ,zÚ ³µŠ¶¨ 8HÕîÌğLo5@ŞÍ‚O–‡×æXßô”ÖöÀ¶VbÊ&ÔpNM@ƒàlÊ9ƒ©š±–‰µI*I=2SJ Äúzü£ÀŸ,<—ÕphÀ¥Íû¨¬úø`(6°²ø¶ÓL{TßI²è #v· l4›¥rİA)ä³öI^c[[ÍuV,°‚<ÚŞã‘?‡x¬2Â£ş ¥ñ,ŞÕòõTw£ğvFˆèspGíÂvÌã#Ğn?b+°ãi§šjG
+Õ]8ŞØIE[£ÉÍ×ë)	!´k¶’éÒµ R|MJ¦£zk¦#¦Ã2¦£~é˜õJÁt«ˆÌ¢§e:fkmÓ±\˜­Œx¢·¦ãıĞ0Ë†Ã™õm£òFÚUŞF¼¬¼1Ep¦³Zj)Å„xÎnëŠú^rr
+Y²M*•İ¨ïqsÚúia£¾Çº!ªï	Õ©ïM]}š×÷˜´¢¾×M}¨‹ê{Ï$ßÆzKÚ‚“åÖ!ë-‰íÍõ–ƒpºŞRÛëõzKê,§»ĞÀGàœ}û¬ï…`}ÉA[ŞÃjÒê^WKZÜ#êk{¤éŞHôÉÊ±{Naz|H]o;bËªK;ÕÔ;ğ«»ãN9}±­ok$å$:*£¾É l0g•Öòµ8àıY¬·5ÖÕÚÄä÷(/ã>dAI}XWÃ|DsrÓÇ’ZŞ#væñ±Ö˜M »}ÔPõ_Ãxdä'<Ò«¾C-Èè®? K¶#j2²ÃZ
+âgÆhbÊÎµøvÒ©ïùTW²õàá(-Õ‘6¨ú £:î¹”êˆ¦ê¨Ù9Õ1iÕu†FóhAÔET'Œi_VMu¬'Ë­#¨ÚŞ£:–¹ªS÷zIuÌGğ0ŞMqàRHêI‡ÁH±¢¡@Sr]_M
+vD{ƒìhÓUFXöI¶£–Ï;æó!t÷DÔ–|Gå•³ğÈµî3’|ë)ûÖ&¡R®§¤ÁP®§¤îI×S²1À®uVøa½s%"Ø\]»µßOû	ÈÁ`}q¡mUø¨²æ³=ª:ùšˆj?Û£–èxÚŸ}¶GTfŸííwTóÙëƒæ³=šGSë˜ûH"îì
+ü˜ŒüˆšıI5”qcJ&MfÑGŸŞN_8å]¾šü¼m¥„èªü¨’˜ûˆ¢
+û¨Ñ)õ1a9ôñÎ©>ÚÇÚäF³+ª>Ö ›æ±Àq¸G-oÑËÖ5ìi{¼B=æcwè-3¤O`ı±\X_KÈ_£iÏùšÀ@x?,@©óüõƒæo96ßMË>}°¶|æ1ŸÁ¼'¢¶Ş7“Èk?‘¸ÖİJËîì›Ù·6	•rßLæ1÷„˜ÇÇ »Ö;µiHöÍDÂ}3i.éöÍ¤½’Ø`BKàZF€÷ãŞ~ØáYï/ß&ÔÏ÷ÊÂQï¼üì·?+í•Ù´@ÍË;ª©î±>hÊ{DùøúíØF7!«ğvYâ£zÂVSùH‘ò5¦®¾¡vŠoİlĞŸé÷öu;\ß•ù?şH¿ö¶šävl‡r[¬¼Ú–…Jk¶e!ºÚg¬.Û–…™g7“UøXü%,ğQÛ›Gú‘V$>u¯×‡íQ/`ÁÛ[åÊè°½î˜®Ûëª‰Ûc×¡šÉA–nø×¶|1¾åSj_‰Ê¹>bå8òC¾/È÷sM~H^O~]×ä÷(»G~=k“P©ÉCM~Ø=9ù‘1ß£†Œü4Ää‡sIK~¸WŠ…–«ˆÌ¢§>1Ú¢ÑÍw1do|=ç NQ‘ÏÛì³ı¨èìE7mUQä#ªº"Q>¾ÈG;¶QäÃMÈŠ|,(¨ùñË`ª',òa5E‘ï‰Ñù˜1%ú‘6ªoılXTßd1º,GEU}_UÉF“•‹.ŸËiE 1ø°±Å²ù¹Ñ–`78Ll&ª…>Ö ½™ãZŞ">Úˆ ø´=^ás†±;ö–Òg½şX®P¯¯%$=ê©ôFáí<3Ñç Œ¥çü5˜üB±ŸÂ9ƒ£>Ò«6Õ’‘a²ËÏôˆ¼ö;½kİõ°ìÎ—z}k“P)¿Õ£ÁP~¬GİRìZçdn¬! <¬!£<–K*Êc½RPŞ*"³è©ÏA§¶VÑ–ƒşÄ5«é­‚ÁFs ÄŒçî«-òyëK
+'îÓB-l•ùpÂ:1,/ôQEi¥ëiJ}Äâ´ÖGã¹QìcæÔÕ>ÜÂN¹¯Ÿ«oídº¬G÷­K¥é·vTZó­Õ·vX]ÂdƒY
+j
+Åøë÷gÔ¦s^!¹¸¶K~TŸŞ_ğßÜ˜ÛİÂ>Ò†dÃLUo—Ûeû0ŠÚq›eÿ…{eöÆp¹UfOIºS&vS¿Qf?°½]‘ä“Ûd’”<õ¨¿‡l’)ÖhúŠ©ºj¼{??Øå}ê³Ág±ì­ gêĞ£²zĞY»Œ%T Çƒ¡=îô:c€]c“%ÕXƒÑóKz¼WrĞ[Fd=%èq[«hK@oxatæ†§z« ½N?Æ³á‡…\†˜LK'U"¶ÎÂƒd³Ê³ğ°’â,<ª($=¢§9Xœ–Ó‰ìéqsê³ğp¤Çº!"=a .ëÁÑ-ºd©4]tI¥5‹.ùĞ¨–û`uÙ¢Ë'’ocÑ%mNÿƒiÉçœk1õı´âÿç³ğR²9€ûüz÷tÔŠhGN¢Ó=ıQBr:ö†;ötÜáÒNê‘üôšâtäìÖ	èİ w÷ùÆ²ÏŸ€Sõä>uúnÔ–å8€OŸ…ÖCñL~;cØ·¬f…l[ñ5lÎ@[èUıˆ„²êG´µU?ê´êGÍ®«~XCRõCÂªñKYõ£½ÒTı™EO]õ£¶VÑ–Uıú©Ú¯ú=Ñ[ÍGw¼š‚Ë†Ãr¬ozLÌ{®–”³Iğ£¾;èÀ`µ5¤P«©š±–‰µI&I=2SJ Äúzü£ÀŸ,<—ÕphÀ¥Íû¨¬úø`(6°²ø¶Ó´°GõéäŞÍ¢ŒØÕ Ø}û¦ÀÉ2
+endstream
+endobj
+11 0 obj
+<</Title(Untitled-2)/Creator(VectorCraft)/Producer(VectorCraft)/ModDate(D:20261130065854Z)/CreationDate(D:20261130034055Z)>>
+endobj
+12 0 obj
+<</Length 1060/Type/Metadata/Subtype/XML>>
+stream
+<?xpacket begin="ï»¿" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="xmp-writer"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/"  xmlns:xmp="http://ns.adobe.com/xap/1.0/"  xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"  xmlns:xmpTPg="http://ns.adobe.com/xap/1.0/t/pg/"  xmlns:pdf="http://ns.adobe.com/pdf/1.3/" ><dc:title><rdf:Alt><rdf:li xml:lang="x-default">Untitled-2</rdf:li></rdf:Alt></dc:title><xmp:CreatorTool>VectorCraft</xmp:CreatorTool><pdf:Producer>VectorCraft</pdf:Producer><xmp:ModifyDate>2026-11-30T06:58:54+00:00</xmp:ModifyDate><xmp:CreateDate>2026-11-30T03:40:55+00:00</xmp:CreateDate><xmpTPg:NPages>1</xmpTPg:NPages><dc:format>application/pdf</dc:format><xmpMM:InstanceID>21JfpcSxbODS+CAG5UJ53Q==</xmpMM:InstanceID><xmpMM:DocumentID>21JfpcSxbODS+CAG5UJ53Q==</xmpMM:DocumentID><xmpMM:RenditionClass>default</xmpMM:RenditionClass><pdf:PDFVersion>1.7</pdf:PDFVersion></rdf:Description></rdf:RDF></x:xmpmeta><?xpacket end="r"?>
+endstream
+endobj
+13 0 obj
+<</Type/Catalog/Pages 1 0 R/Metadata 12 0 R>>
+endobj
+xref
+0 14
+0000000000 65535 f
+0000000016 00000 n
+0000000067 00000 n
+0000000138 00000 n
+0000000277 00000 n
+0000000800 00000 n
+0000001009 00000 n
+0000001149 00000 n
+0000001229 00000 n
+0000001812 00000 n
+0000008762 00000 n
+0000013570 00000 n
+0000013711 00000 n
+0000014848 00000 n
+trailer
+<</Size 14/Root 13 0 R/Info 11 0 R/ID[(21JfpcSxbODS+CAG5UJ53Q==)(21JfpcSxbODS+CAG5UJ53Q==)]>>
+startxref
+14910
+%%EOF
