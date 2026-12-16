@@ -8,6 +8,10 @@ eyeCascade=cv2.CascadeClassifier("haarcascade_eye")
 def draw_shape(image,classifier,scalefactor,minimumNeighbours,color,text):
     grey_image=cv2.cvtColor(image,cv2.COLOR_RGB2GRAY)
     features=classifier.detectMultiScale(grey_image,scalefactor,minimumNeighbours)
+    cords=[]
+    for(x,y,w,h) in features:
+        cords[x,y,w,h]
+
     pass
 
 def detect_face(image,faceCascade):
