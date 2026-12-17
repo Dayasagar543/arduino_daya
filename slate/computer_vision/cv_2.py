@@ -9,9 +9,9 @@ def draw_shape(image,classifier,scalefactor,minimumNeighbours,color,text):
     cords=[]
     for(x,y,w,h) in features:
         cv2.rectangle(image,(x,y),(x+w,y+h),"blue",2)
-        cv2.putText(img,text,(x,y-4),cv2.FONT_HERSHEY_SIMPLEX,0.8,"red",1,LINE_AA)
+        cv2.putText(image,text,(x,y-4),cv2.FONT_HERSHEY_SIMPLEX,0.8,color,1,LINE_AA)
         cords=[x,y,w,h]
-return cords,image
+    return cords,image
 
 def detect_face(image,faceCascade):
     color={"red":{255,0,0},"green":(0,255,0),"blue":(0,0,255)}
