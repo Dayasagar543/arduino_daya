@@ -16,7 +16,12 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+from slate_school_Web import views
 
 urlpatterns = [
+    path('',views.home,name='home'),
     path('admin/', admin.site.urls),
+    path('about/',views.about,name='about'),
+    path('contactus/',views.contactus,name='contactus'),
+    path('career/',views.career,name='career'),
 ]
