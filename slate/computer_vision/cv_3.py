@@ -16,7 +16,7 @@ def draw_shape(image,classifier,scalefactor,minimumNeighbours,color,text):
         cords[x,y,w,h]
     return cords
 
-def detect_face(image,faceCascade,eyeCascade):
+def detect_face(image,faceCascade,eyeCascade): 
     color={"red":(255,0,0),"green":(0,255,0),"blue":(0,0,255)}
     cords=draw_shape(image,faceCascade,1.1,10,color["blue"],"face")
     if len(cords)==4:
