@@ -1,7 +1,7 @@
 from django.http import HttpResponse
 
 def home(req):
-    return HttpResponse('<p>hi there how are you doing home </p>')
+    return HttpResponse('<p>hi there how are you doing homegit s </p>')
 def about(req):
     return HttpResponse('<p>hi there how are you doing about </p>')
 def career(req):
